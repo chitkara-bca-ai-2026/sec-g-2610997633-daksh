@@ -1,1 +1,1 @@
-In this lab I worked on reading a document and counting its lines, words and characters. The program can also display the document with line numbers. It creates a sample document if one is not already present.
+In this lab I made a tool to read a document and count its lines, words and characters. I used split to count words and removed line endings when counting characters. This gave me practice working with file contents line by line.

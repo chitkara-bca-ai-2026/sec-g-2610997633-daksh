@@ -1,1 +1,1 @@
-This lab covers writing and reading a text file. The notes program saves the entered text in notes.txt and displays it when requested. Saving again replaces the old notes because the file is opened in write mode.
+This lab helped me practice reading and writing text files. I made a notes program that saves text and reads it back from notes.txt. One thing I understood here is that write mode replaces the existing content, so saving new notes overwrites the old ones.

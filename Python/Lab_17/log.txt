@@ -1,1 +1,1 @@
-In this lab I divided the student record program into functions. The program stores names and marks, displays the total and average, and lets us add or search for a student using the roll number.
+In this lab I worked with functions to manage student records. I separated adding a student, displaying details and calculating results into different functions. This helped me see how breaking a program into smaller parts makes the menu easier to follow.

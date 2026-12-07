@@ -1,1 +1,1 @@
-I used recursion to calculate factorial and generate Fibonacci numbers. Each function calls itself until it reaches a base case. The program limits the input so the recursive calculations stay manageable.
+I used recursion in this lab to calculate factorial and make a Fibonacci series. I focused on the base cases because the function needs a point where it stops calling itself. I also kept limits on the input since recursive Fibonacci becomes slow for larger numbers.

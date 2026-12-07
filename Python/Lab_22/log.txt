@@ -1,1 +1,1 @@
-I made a keyword search program that reads a report line by line. It shows the lines containing the keyword and the total number of matches. The search ignores the difference between uppercase and lowercase letters.
+I worked on searching for a keyword in a text file. The program shows the matching lines and counts the occurrences, ignoring uppercase and lowercase differences. This helped me practice reading a file and using a regular expression for whole-word matching.

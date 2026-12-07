@@ -1,1 +1,1 @@
-In this lab I made an inventory menu using a list. It can show the items, add or remove an item, and sort the list. I used a loop so the menu keeps running until the exit option is selected.
+In this lab I worked on a small inventory system. I used a list to keep the items and made a menu to add, remove, view and sort them. This helped me understand how list methods can be used in a practical program. I also added a check for an empty item name and for items that are not in the list.

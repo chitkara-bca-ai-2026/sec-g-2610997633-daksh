@@ -1,1 +1,1 @@
-This program stores student names and marks in a text file. It reads the saved records, displays them and calculates the class average. New records are added at the end of the file.
+For this lab I made a program that saves student names and marks in a file. It reads the records back and calculates the class average. I used append mode for new entries and handled records that do not contain valid marks.

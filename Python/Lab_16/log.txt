@@ -1,1 +1,1 @@
-I made a calculator using separate functions for the operations. It also keeps a calculation history and uses square as the default power when no exponent is entered. Division and remainder by zero are handled in the program.
+I made a calculator with separate functions for each operation. This gave me practice with functions and return values. I also kept a history of calculations and used a default exponent for squaring. I had to account for cases like division by zero and invalid number input.

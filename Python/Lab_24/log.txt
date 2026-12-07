@@ -1,1 +1,1 @@
-In this lab I used the csv module to read student data from a CSV file. The program displays all the records and has an option to show students who scored above 50. A sample CSV is created if the file is missing.
+I used the csv module in this lab to work with student results. The program reads the rows, displays the records and filters students with marks above 50. This helped me understand how CSV data can be read using column names.

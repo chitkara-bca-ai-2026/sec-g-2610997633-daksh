@@ -1,1 +1,1 @@
-This lab is about managing student details using a dictionary. The menu can add, search, update and delete records, and it calculates the total and average marks for a student.
+For this lab I made a student information system using a dictionary. I used the roll number to find each student and stored their details and marks inside it. Working on the menu helped me understand how to add, update and delete dictionary records and calculate an average.

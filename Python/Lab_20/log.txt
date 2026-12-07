@@ -1,1 +1,1 @@
-I made a daily log book using file handling. New entries are added using append mode, so the previous entries stay in the file. The program can also read and display the saved entries with numbers.
+I made a daily log book to practice append mode. Unlike write mode, append adds a new entry at the end without replacing the previous ones. I also included an option to read the file and display the entries with numbers.

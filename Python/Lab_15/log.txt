@@ -1,1 +1,7 @@
-For this lab I made a student information system using a dictionary. I used the roll number to find each student and stored their details and marks inside it. Working on the menu helped me understand how to add, update and delete dictionary records and calculate an average.
+Lab 15 - Student Information Management
+
+The task was to make a system to store and manage student records and calculate their results.
+
+I used a dictionary with roll numbers as keys and stored each student's details and marks inside it. The menu lets us search, add, update and delete records and calculate totals and averages.
+
+Nested dictionaries can be confusing when accessing a student's marks or changing a field. This lab helped me understand how to use a key to find a record and then access the values inside it.

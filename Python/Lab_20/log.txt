@@ -1,1 +1,7 @@
-I made a daily log book to practice append mode. Unlike write mode, append adds a new entry at the end without replacing the previous ones. I also included an option to read the file and display the entries with numbers.
+Lab 20 - Daily Log Book
+
+The task was to make a log book that adds entries to a file and displays them later.
+
+I used append mode to add entries to daily_log.txt and read mode to show the saved lines. A loop gives each displayed entry a number.
+
+Append mode and write mode can be easy to mix up. Append adds to the existing file, while write mode replaces its contents. This lab helped me understand how to keep previous entries when adding new ones.

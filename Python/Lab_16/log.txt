@@ -1,1 +1,7 @@
-I made a calculator with separate functions for each operation. This gave me practice with functions and return values. I also kept a history of calculations and used a default exponent for squaring. I had to account for cases like division by zero and invalid number input.
+Lab 16 - Utility Calculator
+
+The task was to make a calculator with different operations and a history of calculations.
+
+I wrote separate functions for addition, subtraction, multiplication, division, modulus and power. The menu takes the numbers and calls the required function. Power uses 2 as the default exponent.
+
+Handling zero in division and modulus is something to pay attention to because those operations cannot divide by zero. I learned how functions, parameters, return values and default arguments can be used in one program.

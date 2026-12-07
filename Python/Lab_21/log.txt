@@ -1,1 +1,7 @@
-In this lab I made a tool to read a document and count its lines, words and characters. I used split to count words and removed line endings when counting characters. This gave me practice working with file contents line by line.
+Lab 21 - Document Statistics Tool
+
+The task was to read a document and count its lines, words and characters.
+
+I read the file into lines, used split to count the words and counted characters after removing line endings. The program can also display the document with line numbers.
+
+Character counting can be confusing because newline characters can affect the total. Here the line endings are removed before counting. I learned how to process file content and calculate simple statistics from it.

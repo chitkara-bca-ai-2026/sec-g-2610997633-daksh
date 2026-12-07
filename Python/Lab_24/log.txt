@@ -1,1 +1,7 @@
-I used the csv module in this lab to work with student results. The program reads the rows, displays the records and filters students with marks above 50. This helped me understand how CSV data can be read using column names.
+Lab 24 - Student Result Analysis
+
+The task was to read student results from a CSV file and show students with marks above 50.
+
+I used the csv module and DictReader to access columns such as Name and Marks. The program displays all records and has a separate option to filter them.
+
+CSV values are read as text, so comparing marks as numbers requires conversion first. This lab helped me understand how to work with rows and column names in a CSV file.

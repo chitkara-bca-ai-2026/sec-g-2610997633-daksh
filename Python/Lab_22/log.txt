@@ -1,1 +1,7 @@
-I worked on searching for a keyword in a text file. The program shows the matching lines and counts the occurrences, ignoring uppercase and lowercase differences. This helped me practice reading a file and using a regular expression for whole-word matching.
+Lab 22 - Keyword Search Utility
+
+The task was to search a document for a keyword and show where it appears.
+
+I read the report line by line and used a regular expression to find whole-word matches without caring about uppercase or lowercase. The program displays matching lines and counts the occurrences.
+
+Whole-word matching can be confusing: searching for a short word should not necessarily count it when it is part of a longer word. I learned how regular expressions and line numbers can help with searching text.

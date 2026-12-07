@@ -1,1 +1,7 @@
-In this lab I worked on a small inventory system. I used a list to keep the items and made a menu to add, remove, view and sort them. This helped me understand how list methods can be used in a practical program. I also added a check for an empty item name and for items that are not in the list.
+Lab 13 - Inventory Control System
+
+The task was to make an inventory system where we can view, add, remove and sort items.
+
+I used a list to store the items and a while loop to keep the menu running. I used append, remove and sort for the different options.
+
+One part that could be confusing is removing an item that is not in the list. The program checks if the item exists first. I learned how list methods and conditions work together in a menu program.

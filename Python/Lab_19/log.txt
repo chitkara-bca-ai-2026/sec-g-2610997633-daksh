@@ -1,1 +1,7 @@
-This lab helped me practice reading and writing text files. I made a notes program that saves text and reads it back from notes.txt. One thing I understood here is that write mode replaces the existing content, so saving new notes overwrites the old ones.
+Lab 19 - Student Notes Management
+
+The task was to save notes in a text file and read them back.
+
+I used file handling with write mode to save the entered text and read mode to display it. The program also checks whether the notes file exists before reading.
+
+A confusing point is that opening a file in write mode replaces its old contents. The menu mentions this so it is clear when saving notes. I learned the difference between saving data in a file and keeping it only while the program runs.

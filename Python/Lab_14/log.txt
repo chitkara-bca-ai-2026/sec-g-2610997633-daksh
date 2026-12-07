@@ -1,1 +1,7 @@
-I made a library book manager in this lab. I stored each book's details in a tuple and used sets for the available categories and the wishlist. Comparing the two sets helped me understand union, intersection and difference in a more practical way.
+Lab 14 - Library Book Collection
+
+The task was to manage book records and compare library categories with a student wishlist.
+
+I stored book details as tuples in a list and used sets for the categories. The menu can add books and compare the sets using intersection, difference and union.
+
+The difference between intersection and difference can be confusing: intersection shows categories in both sets, while wishlist minus library shows requested categories that are missing. This lab helped me understand where tuples and sets can be useful.

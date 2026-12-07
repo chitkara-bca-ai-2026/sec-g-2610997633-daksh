@@ -1,1 +1,7 @@
-In this lab I worked with functions to manage student records. I separated adding a student, displaying details and calculating results into different functions. This helped me see how breaking a program into smaller parts makes the menu easier to follow.
+Lab 17 - Student Records Handling
+
+The task was to make a student records program using functions.
+
+I stored the records in a dictionary and made separate functions to add a student, calculate results and display details. The menu also allows searching by roll number.
+
+Passing the records and marks to the right function can be confusing at first. It helps to follow what each function receives and returns. I learned how dividing work into functions makes the program easier to follow.

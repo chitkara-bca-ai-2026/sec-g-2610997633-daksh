@@ -1,1 +1,7 @@
-For this lab I made a program that saves student names and marks in a file. It reads the records back and calculates the class average. I used append mode for new entries and handled records that do not contain valid marks.
+Lab 23 - Student Marks File
+
+The task was to store student names and marks in a file and calculate the class average.
+
+I saved each record as a name and mark separated by a comma. The program reads the lines, converts marks to numbers, displays valid records and appends new ones.
+
+Reading marks from a file can be confusing because file contents start as text. The program converts the mark to a number and skips invalid records. I learned how to read, write and process simple records in a text file.

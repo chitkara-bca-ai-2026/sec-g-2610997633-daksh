@@ -1,1 +1,7 @@
-I used recursion in this lab to calculate factorial and make a Fibonacci series. I focused on the base cases because the function needs a point where it stops calling itself. I also kept limits on the input since recursive Fibonacci becomes slow for larger numbers.
+Lab 18 - Mathematics Learning Tool
+
+The task was to calculate factorial and generate a Fibonacci series using recursion.
+
+I made separate recursive functions for factorial and Fibonacci, then added a menu to choose between them. Each function calls itself with a smaller input.
+
+The base case can be confusing because it decides when the calls stop. For example, factorial returns 1 when the input is 0 or 1. I learned that recursion needs a stopping point and that recursive Fibonacci gets slow for larger inputs.

@@ -1,12 +1,17 @@
+from pathlib import Path
+
 import pandas as pd
 
-df = pd.DataFrame({
-    "Item": ["Pen", "Book", "Bag", "Lamp"],
-    "Price": [10, 120, 600, 350],
-    "Qty": [20, 10, 2, 3],
-})
-
-df["Bill"] = df["Price"] * df["Qty"]
-high_sales = df[df["Bill"] >= 500].sort_values("Bill", ascending=False)
-print(high_sales[["Item", "Bill"]])
-high_sales.to_csv("top_sales.csv", index=False)
+df = pd.read_csv(Path(__file__).with_name("sales_data.csv"))
+print(df.to_string(index=False))
+print("Shape:", df.shape)
+print(df.head().to_string(index=False))
+minimum = float(input("Minimum transaction amount: "))
+amount_match = df["Amount"] >= minimum
+matches = df[amount_match]
+print(matches.to_string(index=False))
+print("Matching transactions:", len(matches))
+city = input("City: ").strip().casefold()
+matches = df[amount_match & (df["City"].str.casefold() == city)]
+print(matches.to_string(index=False))
+print("Matching transactions:", len(matches))

@@ -23,7 +23,7 @@ git clone https://github.com/chitkara-bca-ai-2026/sec-g-2610997633-daksh.git
 
 This repository is your central coursework portfolio across lab courses. Keep your work organized inside their respective subject folders:
 
-* **`Python/`** — Python Programming lab assignments (Labs 01–25, [Lab 28](Python/Lab_28/) and [Lab 29](Python/Lab_29/)) and Past Test Practice Questions.
+* **[`Python/`](Python/)** — Python Programming lab assignments (Labs 01–30) and Past Test Practice Questions.
 * **`CST/`** — Client Side Technology (HTML, CSS, JS) lab exercises (Labs 01 to 13).
 
 ```text
@@ -41,8 +41,11 @@ sec-g-2610997633-daksh/
 │   ├── Lab_23/                              (Student Marks File Handling Tool)
 │   ├── Lab_24/                              (Student Result Analysis System - CSV)
 │   ├── Lab_25/                              (Scientific Data Processing - NumPy)
-│   ├── Lab_28/                              (Create and view a student DataFrame)
-│   ├── Lab_29/                              (Calculate shop bills and export top sales)
+│   ├── Lab_26/                              (Image Data Processing)
+│   ├── Lab_27/                              (Data Analysis Tool)
+│   ├── Lab_28/                              (Employee Record Management System)
+│   ├── Lab_29/                              (Sales Data Analysis)
+│   ├── Lab_30/                              (Statistical Data Analysis)
 │   └── Past_Test_Practice_Questions/        (10 Testpad practice questions & self-tests)
 │
 └── CST/                                     <--- [Client Side Technologies]

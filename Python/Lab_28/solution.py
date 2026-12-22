@@ -1,14 +1,18 @@
 import pandas as pd
 
 df = pd.DataFrame({
-    "Roll": [1, 2, 3, 4, 5],
-    "Name": ["A", "B", "C", "D", "E"],
-    "City": ["DL", "CH", "CH", "DL", "PN"],
-    "Marks": [78, 92, 85, 66, 90],
+    "Emp_ID": [101, 102, 103, 104, 105],
+    "Name": ["Aman", "Riya", "Karan", "Neha", "Vikram"],
+    "Department": ["IT", "HR", "IT", "Finance", "HR"],
+    "Salary": [55000, 48000, 62000, 52000, 46000],
 })
-
-print("Shape:", df.shape)
-print("Columns:", list(df.columns))
-print("First three rows:\n", df.head(3))
-print("Last two rows:\n", df.tail(2))
-print("Column types:\n", df.dtypes)
+print(df.to_string(index=False))
+print("Shape:", df.shape, "Columns:", list(df.columns))
+print(df.head(3).to_string(index=False))
+salary = df["Salary"]
+print(f"Average salary: {salary.mean():.2f}")
+print("Highest salary:", salary.max(), "Lowest salary:", salary.min())
+df["Bonus"] = salary * 0.10
+print(df.to_string(index=False))
+department = input("Department: ").strip().casefold()
+print(df[df["Department"].str.casefold() == department].to_string(index=False))

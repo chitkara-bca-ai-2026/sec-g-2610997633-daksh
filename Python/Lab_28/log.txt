@@ -1,1 +1,7 @@
-The bonus column uses 10% of each salary. The department filter selects matching employees.
+Lab 28 - Employee Record Management System
+
+The task was to organise five employee records in a pandas DataFrame and find employees by department.
+
+I kept the employee ID, name, department and salary in separate columns. I used the salary column to find the average, highest and lowest pay. Then I multiplied it by 0.10 to add a bonus for each employee.
+
+Searching for IT showed Aman and Karan with bonuses of 5500 and 6200. Using the salary column directly made it possible to work out every bonus in one step.

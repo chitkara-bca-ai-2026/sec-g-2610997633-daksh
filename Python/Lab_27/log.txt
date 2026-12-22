@@ -1,1 +1,7 @@
-The above-average filter excludes values equal to the mean. Standard deviation below 10 indicates low variation.
+Lab 27 - Data Analysis Tool
+
+The task was to take a set of numbers and see how much they vary. I stored the inputs in a NumPy array and calculated the mean, variance and standard deviation.
+
+For 60, 70, 80, 90 and 100, the mean was 80 and the standard deviation was 14.14. The program reported high variation because the standard deviation was at least 10.
+
+I used data > mean to pick the values above average. The value 80 is equal to the mean, so only 90 and 100 were counted.

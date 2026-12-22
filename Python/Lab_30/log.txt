@@ -1,1 +1,7 @@
-The highest and lowest indices identify complete rows, including the month and city.
+Lab 30 - Statistical Data Analysis
+
+The task was to compare units sold and revenue in campus_sales.csv and show the records with the highest and lowest values.
+
+I calculated the mean, maximum and minimum for each column. For revenue, the average was 43750. The highest was 61000 in Delhi in April and the lowest was 30000 in Pune in January.
+
+Using max() gave me the amount, but I also needed the month and city. I used idxmax() to get the row number and loc to read the full record. I did the same with idxmin() for the lowest value.

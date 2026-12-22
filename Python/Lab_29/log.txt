@@ -1,1 +1,7 @@
-The amount filter includes transactions at the cutoff. The city filter narrows those results further.
+Lab 29 - Sales Data Analysis
+
+The task was to read sales_data.csv and find transactions by amount and city.
+
+I loaded the file with pandas and used the Amount column to select sales at or above the amount entered. I used >= because a sale exactly at the cutoff should count too.
+
+With 1500 as the minimum, five transactions matched. Adding Delhi as the city narrowed it down to two, for 3200 and 4500. Both conditions had to match on the same row.

@@ -1,1 +1,7 @@
-Copying the top-left crop keeps its brightness adjustment separate from the original grid.
+Lab 26 - Image Data Processing
+
+The task was to use a NumPy array as a small image. I arranged the values from 10 to 160 in four rows and four columns.
+
+I used the row and column numbers to pick a pixel. Row 1 and column 2 gave 70 because the numbering starts at zero. To change the brightness of just one part, I copied the top-left four pixels before adding 25.
+
+The first pixel became 35 in the crop and stayed 10 in the original grid. That example shows why I used copy() before changing the values.

@@ -1,0 +1,3 @@
+Multiplying Price by Qty gives the bill for each item. The worked example
+uses a cutoff of 500, so the pen sale of 200 drops out. Book and Bag each
+total 1200, followed by Lamp at 1050. The CSV omits the pandas index.
